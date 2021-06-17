@@ -9,6 +9,7 @@
 - [RequestBin](https://requestbin.com/)
 - [CloudFlare](https://cloudflare.com/)
 - [ipify](https://www.ipify.org)
+- [test-cors](https://www.test-cors.org/)
 
 ## Certificate
 - [Decoder.Link](https://decoder.link/converter)
