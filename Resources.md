@@ -14,3 +14,8 @@
 ## Certificate
 - [Decoder.Link](https://decoder.link/converter)
 - [SSL Labs](https://www.ssllabs.com/ssltest/)
+
+## 
+- https://hstspreload.org/
+- https://securityheaders.com/
+- https://www.test-cors.org/
