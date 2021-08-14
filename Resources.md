@@ -28,3 +28,5 @@
 * https://opentelemetry.io/
 * https://dapr.io/
 * https://nblumhardt.com/2016/11/ilogger-beginscope/
+* https://docs.microsoft.com/en-us/dotnet/standard/parallel-programming/task-parallel-library-tpl
+* * https://www.c-sharpcorner.com/article/task-parallel-library-101-using-c-sharp/
