@@ -20,3 +20,11 @@
 - https://securityheaders.com/
 - https://www.test-cors.org/
 - [WebPageTest](https://www.webpagetest.org/)
+
+##
+https://peter.bourgon.org/blog/2017/02/21/metrics-tracing-and-logging.html
+https://nblumhardt.com/2016/11/ilogger-beginscope/
+https://dapr.io/
+https://prometheus.io/
+https://zipkin.io/
+https://opentelemetry.io/
