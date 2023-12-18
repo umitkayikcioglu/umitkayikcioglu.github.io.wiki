@@ -14,6 +14,7 @@
 ## Certificate
 - [Decoder.Link](https://decoder.link/converter)
 - [SSL Labs](https://www.ssllabs.com/ssltest/)
+- [JWS Gen](https://8gwifi.org/jwsgen.jsp)
 
 ## 
 - https://hstspreload.org/
